@@ -81,8 +81,11 @@ async function bootstrap() {
       )
       .addTag('auth', 'Authentication endpoints')
       .addTag('users', 'User management endpoints')
+<<<<<<< HEAD
       .addTag('reservations', 'Reservation management endpoints')
       .addTag('orders', 'Order management endpoints')
+=======
+>>>>>>> 222bc97e7bc487948ae84d7d6c60ad0d0cb6a0df
       .build();
 
     const document = SwaggerModule.createDocument(app, config);

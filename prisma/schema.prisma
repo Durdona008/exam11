@@ -23,8 +23,11 @@ model User {
   createdAt    DateTime @default(now()) @map("created_at")
   updatedAt    DateTime @updatedAt @map("updated_at")
 
+<<<<<<< HEAD
   orders       Order[]
 
+=======
+>>>>>>> 222bc97e7bc487948ae84d7d6c60ad0d0cb6a0df
   @@map("users")
 }
 
@@ -33,6 +36,7 @@ enum Role {
   ADMIN
   MODERATOR
 }
+<<<<<<< HEAD
 
 model Category {
   id        String   @id @default(uuid())
@@ -128,3 +132,5 @@ model OrderItem {
   @@index([productId])
   @@map("order_items")
 }
+=======
+>>>>>>> 222bc97e7bc487948ae84d7d6c60ad0d0cb6a0df

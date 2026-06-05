@@ -1,7 +1,10 @@
 // prisma/seed.ts
 import { PrismaClient, Role } from '@prisma/client';
 import * as bcrypt from 'bcrypt';
+<<<<<<< HEAD
 import { Prisma } from '@prisma/client';
+=======
+>>>>>>> 222bc97e7bc487948ae84d7d6c60ad0d0cb6a0df
 
 const prisma = new PrismaClient();
 
@@ -10,7 +13,11 @@ async function main() {
 
   const saltRounds = 12;
 
+<<<<<<< HEAD
   // ─── Users ──────────────────────────────────────────────────────────────────
+=======
+  // Create Admin User
+>>>>>>> 222bc97e7bc487948ae84d7d6c60ad0d0cb6a0df
   const adminPassword = await bcrypt.hash('Admin@123456', saltRounds);
   const admin = await prisma.user.upsert({
     where: { email: 'admin@example.com' },
@@ -27,6 +34,10 @@ async function main() {
     },
   });
 
+<<<<<<< HEAD
+=======
+  // Create Regular User
+>>>>>>> 222bc97e7bc487948ae84d7d6c60ad0d0cb6a0df
   const userPassword = await bcrypt.hash('User@123456', saltRounds);
   const user = await prisma.user.upsert({
     where: { email: 'user@example.com' },
@@ -43,6 +54,7 @@ async function main() {
     },
   });
 
+<<<<<<< HEAD
   // ─── Categories ──────────────────────────────────────────────────────────────
   const categoriesData = [
     { name: 'Electronics', image: 'https://example.com/images/electronics.png' },
@@ -151,6 +163,10 @@ async function main() {
   console.log(`👤 User:  ${user.email}`);
   console.log(`📦 Categories: ${categoriesData.length}`);
   console.log(`🛍️  Products created: ${productCount}`);
+=======
+  console.log('✅ Seed completed!');
+  console.log({ admin, user });
+>>>>>>> 222bc97e7bc487948ae84d7d6c60ad0d0cb6a0df
 }
 
 main()

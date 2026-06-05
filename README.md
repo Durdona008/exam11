@@ -270,6 +270,7 @@ Errors:
   "path": "/api/v1/auth/login"
 }
 ```
+<<<<<<< HEAD
 
 ---
 
@@ -432,3 +433,5 @@ curl -X DELETE http://localhost:3000/api/v1/products/<uuid> \
 npx prisma migrate dev --name add_products
 npm run prisma:seed
 ```
+=======
+>>>>>>> 222bc97e7bc487948ae84d7d6c60ad0d0cb6a0df
